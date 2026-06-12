@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - Social Media Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>Social Media Platform</h2>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <div class="post-box">
+        <h3>What's on your mind?</h3>
+
+        <input type="text" id="username" placeholder="Username">
+
+        <textarea id="postContent" placeholder="Write a post..."></textarea>
+
+        <button onclick="createPost()">Post</button>
+
+        <button id="followBtn" onclick="toggleFollow()">
+            Follow
+        </button>
+    </div>
+
+    <div id="posts"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
